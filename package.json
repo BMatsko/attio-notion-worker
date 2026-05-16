@@ -1,0 +1,17 @@
+{
+  "name": "attio-notion-worker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Notion Worker that syncs Attio People and Companies into Notion managed databases.",
+  "main": "index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "deploy": "ntn deploy"
+  },
+  "dependencies": {
+    "@notionhq/workers": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
