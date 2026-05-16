@@ -1,0 +1,7 @@
+node_modules/
+.ntn/
+.env
+.env.*
+*.log
+.DS_Store
+dist/
